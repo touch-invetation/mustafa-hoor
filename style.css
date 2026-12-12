@@ -1956,5 +1956,5 @@ body.opened .mono-wrap::after   { animation: shineSweep 4.5s ease-in-out 8.4s in
 .rsvp-modal .rsvp-done { margin: 10px 0 6px; }
 .modal-backdrop.show { opacity: .35; background: #4b3d60; }
 
-/* تجربة: كرت «كلمة للعروسين» بدون خطوط الإطار الداخلي */
-.slide-wishes .contain::before { display: none; }
+/* بدون خطوط الإطار الداخلي بكل كروت الدعوة */
+.contain::before { display: none; }
