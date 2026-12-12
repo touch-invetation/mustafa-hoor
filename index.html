@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دعوة خطوبة مصطفى وحور</title>
+    <meta name="description" content="خطوبة مصطفى وحور">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:url" content="https://touch-invetation.github.io/mustafa-hoor/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="خطوبة مصطفى وحور" />
+    <meta property="og:image" content="https://touch-invetation.github.io/mustafa-hoor/invite.jpg" />
+    <meta property="og:image:secure_url" content="https://touch-invetation.github.io/mustafa-hoor/invite.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="twitter:domain" content="touch-invetation.github.io" />
+    <meta property="twitter:url" content="https://touch-invetation.github.io/mustafa-hoor/" />
+    <meta name="twitter:title" content="خطوبة مصطفى وحور" />
+    <meta name="twitter:image" content="https://touch-invetation.github.io/mustafa-hoor/invite.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&family=Amiri:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- ملف التنسيق بعد البوتستراب عشان تنطبق قواعدنا -->
+    <!-- <link rel="stylesheet" href="style.css?v=18"> -->
+     <link rel="stylesheet" href="style.css?v=1">
+<script>
+    // يضبط ارتفاع الغلاف بحيث ينتهي كرت الغلاف عند آخر الشاشة بالضبط،
+    // فما يبين شي من بطاقة الدعوة تحته (يشتغل على الآيفون وواتساب والمتصفحات اللي ما بتفهم svh)
+    (function () {
+        var lastW = window.innerWidth;
+        function pageTop(el) {
+            var y = 0;
+            while (el) { y += el.offsetTop; el = el.offsetParent; }
+            return y;
+        }
+        function fitCover() {
+            var vh = window.innerHeight;
+            document.documentElement.style.setProperty('--app-h', vh + 'px');
+            var s = document.querySelector('.slide-1');
+            if (!s) return;
+            var card = s.closest('.contain.reveal') || s.parentElement;
+            s.style.height = '';                         // رجّعه للقيمة الافتراضية أول
+            var extra = card.offsetHeight - s.offsetHeight;   // حشوة الكرت حوالين الغلاف
+            var h = vh - pageTop(card) - extra;
+            s.style.height = Math.max(560, Math.round(h)) + 'px';
+        }
+        document.addEventListener('DOMContentLoaded', fitCover);
+        window.addEventListener('load', fitCover);
+        window.addEventListener('orientationchange', function () { setTimeout(fitCover, 300); });
+        window.addEventListener('resize', function () {
+            if (Math.abs(window.innerWidth - lastW) > 50) { lastW = window.innerWidth; fitCover(); }
+        });
+    })();
+</script>
+</head>
+
+<body class="no-scroll">
+
+    <!-- صفحة الترحيب الأوليّة -->
+    <div id="welcome-overlay" class="welcome-overlay envelope-ov" onclick="enterInvitation()">
+        <div class="env3" aria-hidden="true">
+            <div class="e-oflap"><img src="./env-o-flap.webp" alt=""></div>
+            <img class="e-inner" src="./env-inner.webp" alt="">
+            <div class="env2-card">
+                <span class="ec-top">يتشرفان بدعوتكم</span>
+                <img class="nm" src="./names.png" alt="">
+                <span class="ec-line"></span>
+                <span class="ec-date" dir="ltr">02 . 01 . 2027</span>
+            </div>
+            <img class="e-body" src="./env-c-body.webp" alt="">
+            <div class="e-cflap"><img src="./env-c-flap.webp" alt=""></div>
+            <span class="env-seal"></span>
+        </div>
+    </div>
+
+    <div id="crystal-rain" aria-hidden="true"></div>
+
+    <div class="wedding">
+        <!-- Slide 1: الغلاف (نفس التصميم المرجعي، وكل عنصر بيترسم لحاله لما تنفتح الستارة) -->
+        <div class="contain reveal cover-card">
+            <div class="slide-1">
+                <span class="cover-flora l" aria-hidden="true"></span>
+                <span class="cover-flora r" aria-hidden="true"></span>
+                <span class="cover-vtext">حفل خطوبة</span>
+                <span class="cover-line"></span>
+                <div class="cover-date" dir="ltr"><span>02</span><span>01</span><span>27</span></div>
+                <h1 class="cover-names" aria-label="مصطفى حور"><img src="./names.png" alt="مصطفى حور"></h1>
+                <p class="cover-dua">اللَّهُمَّ بَارِكْ لَهُمَا وَبَارِكْ عَلَيْهِمَا وَاجْمَعْ بَيْنَهُمَا فِي خَيْرٍ</p>
+                <span class="mono-wrap"><img class="cover-mono" src="./monogram.png" alt="م ح"></span>
+            </div>
+        </div>
+
+        <!-- Slide 2: بطاقة الدعوة -->
+        <div class="slide-2 reveal">
+            <div class="invite-card">
+                <img class="card-monogram" src="./monogram.png" alt="">
+                <div class="poem">
+                    <p class="bayt ayah"><span>﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا</span><span>لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ﴾</span></p>
+                    <p class="bayt ayah-ref"><span>سورة الروم - الآية ٢١</span></p>
+                </div>
+                <div class="ornament"><i></i></div>
+                <div class="inviters">
+                    <p class="small-label">تتشرف</p>
+                    <p class="family">عائلة السيد سامي الموسى</p>
+                    <p class="family">و عائلة السيد أنور آل بريج</p>
+                </div>
+                <p class="small-label">بدعوتكم لحضور حفل خطوبة</p>
+                <div class="couple-names">
+                    <img class="nm-img nm-m" src="./name-mustafa.png" alt="مصطفى"><img src="./heart.png" alt=""><img class="nm-img nm-h" src="./name-hoor.png" alt="حور">
+                </div>
+                <div class="ornament"><i></i></div>
+                <!-- <div class="info">
+                    <p><span>السبت</span><b>|</b><span>7 نوفمبر 2026</span></p>
+                    <p><span>الساعة</span><b>|</b><span>7:00 مساءً</span></p>
+                    <p><span>المكان</span><b>|</b><span>قاعة البرستيج - الخليبية</span></p>
+                </div> -->
+                <p class="closing">بحضوركم تكتمل أفراحنا <i class="bi bi-heart-fill heart-ico"></i></p>
+            </div>
+        </div>
+
+        <!-- Slide 3: تنويه -->
+        <div class="slide-20">
+            <div class="contain reveal flora flora-notice">
+                <p class="notice-title">تنويه | جنّة الأطفال منازلهم <i class="bi bi-heart-fill heart-ico"></i></p>
+                <img class="notice-kids" src="./no-kids.png" alt="">
+                <div class="ornament"><i></i></div>
+                <p class="notice-text">
+                    فرحتنا بكم تحلى، وبراحتكم تكمل ليالينا،<br>
+                    والأطفال جنّتهم دارهم، ولكم زينة أفراحنا.<br>
+                    نرجو عدم اصطحاب الأطفال منعاً للإحراج، علماً بوجود طاقم مختص عند المدخل لتنظيم الدخول.
+                </p>
+            </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="slide-4">
+            <div class="contain reveal flora flora-date">
+                <p class="section-title">موعد الحفل</p>
+                <p>السبت - الثاني من يناير</p>
+                <div class="ornament"><i></i></div>
+                <div class="calendar-widget" lang="en" dir="ltr">
+                    <div class="calendar-header">
+                        <h2 class="calendar-month">January</h2>
+                        <span class="calendar-year">2027</span>
+                    </div>
+
+                    <div class="calendar-grid">
+                        <!-- أيام الأسبوع (7 أيام) -->
+                        <div class="day-name">Su</div>
+                        <div class="day-name">Mo</div>
+                        <div class="day-name">Tu</div>
+                        <div class="day-name">We</div>
+                        <div class="day-name">Th</div>
+                        <div class="day-name">Fr</div>
+                        <div class="day-name">Sa</div>
+
+                        <!-- يناير 2027: يوم 1 يوافق الجمعة، والشهر 31 يوماً، والسبت 2 هو يوم الحفل -->
+                        <div class="calendar-day"></div>
+                        <div class="calendar-day"></div>
+                        <div class="calendar-day"></div>
+                        <div class="calendar-day"></div>
+                        <div class="calendar-day"></div>
+                        <div class="calendar-day">1</div>
+                        <div class="calendar-day special-heart">
+                            2
+                            <svg class="heart-svg" viewBox="0 0 100 100">
+                                <path
+                                    d="M50,85 C20,60 5,45 5,30 C5,15 17,5 32,5 C42,5 50,15 50,15 C50,15 58,5 68,5 C83,5 95,15 95,30 C95,45 80,60 50,85 Z"
+                                    fill="none" stroke="currentColor" stroke-width="2.5" />
+                            </svg>
+                        </div>
+                        <div class="calendar-day">3</div>
+                        <div class="calendar-day">4</div>
+                        <div class="calendar-day">5</div>
+                        <div class="calendar-day">6</div>
+                        <div class="calendar-day">7</div>
+                        <div class="calendar-day">8</div>
+                        <div class="calendar-day">9</div>
+                        <div class="calendar-day">10</div>
+                        <div class="calendar-day">11</div>
+                        <div class="calendar-day">12</div>
+                        <div class="calendar-day">13</div>
+                        <div class="calendar-day">14</div>
+                        <div class="calendar-day">15</div>
+                        <div class="calendar-day">16</div>
+                        <div class="calendar-day">17</div>
+                        <div class="calendar-day">18</div>
+                        <div class="calendar-day">19</div>
+                        <div class="calendar-day">20</div>
+                        <div class="calendar-day">21</div>
+                        <div class="calendar-day">22</div>
+                        <div class="calendar-day">23</div>
+                        <div class="calendar-day">24</div>
+                        <div class="calendar-day">25</div>
+                        <div class="calendar-day">26</div>
+                        <div class="calendar-day">27</div>
+                        <div class="calendar-day">28</div>
+                        <div class="calendar-day">29</div>
+                        <div class="calendar-day">30</div>
+                        <div class="calendar-day">31</div>
+                    </div>
+                </div>
+
+                <!-- أزرار الإضافات الجديدة (التقويم وتأكيد الحضور) -->
+                <div class="extra-actions">
+                    <button class="action-btn" onclick="addToCalendar()">
+                        <i class="bi bi-calendar-plus"></i> احفظ الموعد
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="slide-4 slide-countdown">
+            <div class="contain reveal">
+                <div class="countdown-container">
+                    <h3>العدّ التنازلي لحفل الخطوبة</h3>
+                    <div class="countdown-timer">
+                        <div class="time-box"><span id="days">00</span><span class="label">أيام</span></div>
+                        <div class="time-box"><span id="hours">00</span><span class="label">ساعات</span></div>
+                        <div class="time-box"><span id="minutes">00</span><span class="label">دقائق</span></div>
+                        <div class="time-box"><span id="seconds">00</span><span class="label">ثواني</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide-3">
+            <div class="contain reveal flora flora-place">
+                <p class="section-title">الموقع</p>
+                <div class="ornament"><i></i></div>
+                <p class="venue-name venue-en" dir="ltr">Al Habtoor Polo Resort</p>
+                <p class="venue-area">دبي</p>
+                <iframe
+                    src="https://maps.google.com/maps?q=Al%20Habtoor%20Polo%20Resort%20Dubai&hl=ar&z=15&output=embed"
+                    width="300" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                <div class="extra-actions">
+                    <a class="action-btn" target="_blank" rel="noopener"
+                        href="https://share.google/OBSwaF8WmuHKpmWtG">
+                        <i class="bi bi-geo-alt"></i> افتح في الخرائط
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Slide 5 -->
+        <div class="slide-5">
+            <div class="contain reveal flora flora-program">
+                <!-- <h3 class="timeline-title">برنامج الحفل</h3> -->
+                <div class="program-card">
+                    <div class="program-icon"><i class="bi bi-people"></i></div>
+                    <div class="ornament"><i></i></div>
+                    <p class="program-title">استقبال الضيوف</p>
+                    <p class="program-time">يبدأ الساعة 5:00 مساءً</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: تأكيد الحضور -->
+        <div class="slide-6">
+            <div class="contain reveal flora flora-wishes">
+                <div class="wishes-container">
+                    <h3 class="wishes-title">تأكيد الحضور</h3>
+                    <div class="ornament"><i></i></div>
+                    <p class="wishes-subtitle">يسعدنا تأكيد حضوركم</p>
+                    <form class="wishes-form" id="rsvpForm" onsubmit="submitRSVP(event)">
+                        <div class="form-group"><input type="text" id="rsvpName" placeholder="الاسم الكريم" required></div>
+                        <div class="rsvp-choice" role="radiogroup" aria-label="الحالة">
+                            <label><input type="radio" name="rsvpStatus" id="statusAttend" value="حاضر" checked onchange="toggleGuestCount(true)"><span>سأحضر بإذن الله</span></label>
+                            <label><input type="radio" name="rsvpStatus" id="statusApology" value="اعتذار" onchange="toggleGuestCount(false)"><span>أعتذر عن الحضور</span></label>
+                        </div>
+                        <div class="form-group" id="rsvpCountGroup">
+                            <select id="rsvpCount" class="rsvp-select" aria-label="عدد الأشخاص">
+                                <option value="1">شخص واحد</option>
+                                <option value="2">شخصان</option>
+                                <option value="3">ثلاثة أشخاص</option>
+                                <option value="4">أربعة أشخاص</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="submit-btn" id="rsvpSubmitBtn">إرسال التأكيد</button>
+                    </form>
+                    <p id="rsvpSuccess" class="rsvp-done d-none">شكراً لكم! تم تسجيل ردّكم بنجاح <i class="bi bi-heart-fill heart-ico"></i></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: الختام -->
+        <div class="slide-7">
+            <div class="contain reveal flora flora-final">
+                <img class="final-monogram" src="./monogram.png" alt="">
+                <div class="ornament"><i></i></div>
+                <p class="final-names"><img class="final-names-img" src="./names.png" alt="مصطفى وحور"></p>
+                <p class="final-date" dir="ltr">2 . 1 . 2027</p>
+                <i class="bi bi-heart-fill heart-ico"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- زر الموسيقى مع موجات الصوت المتحركة -->
+    <button id="musicToggleBtn" class="music-toggle-btn" onclick="toggleMusic()" aria-label="تحكم بالموسيقى">
+        <div id="musicEqualizer" class="equalizer paused-eq">
+            <span></span><span></span><span></span>
+        </div>
+        <i id="musicIcon" class="bi bi-volume-mute-fill"></i>
+    </button>
+
+    <!-- الموسيقى: ملف mp3 بنفس مجلد الموقع (لازم اسمه music.mp3) -->
+    <audio id="bgMusic" src="music.mp3" loop preload="auto" playsinline muted></audio>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+<!-- Firebase SDKs -->
+<script>
+    let isMusicPlaying = false;
+
+
+    // دالة الدخول الشاملة
+    function enterInvitation() {
+        const welcomeOverlay = document.getElementById('welcome-overlay');
+        if (welcomeOverlay && !welcomeOverlay.classList.contains('open')) {
+            welcomeOverlay.classList.add('open');
+            document.body.classList.remove('no-scroll');
+            // نستنى الظرف يخلص فتح، بعدين يبدأ رسم الغلاف عشان يبين شوي شوي
+            setTimeout(() => document.body.classList.add('opened'), 2700);
+            setTimeout(() => document.body.classList.add('drawn'), 15200);          // احتياط: يظهر كل شي كامل
+
+            setTimeout(() => {
+                welcomeOverlay.style.display = 'none';
+            }, 3200);
+
+            const video = document.querySelector('.slide-1 video');
+            if (video) {
+                video.play().catch(err => console.log(err));
+            }
+
+            playYouTubeAudio();
+            startHeartRain();
+        }
+
+        // نستنى لين يخلص رسم الغلاف قبل ما يبدأ التمرير التلقائي
+        setTimeout(() => {
+            startAutoScroll();
+        }, 12200);
+    }
+
+    // تشغيل وإيقاف الموسيقى مع تحديث الموجات الصوتية
+    const bgMusic = document.getElementById('bgMusic');
+    let userPaused = false;
+
+    function syncMusicUI(playing) {
+        const icon = document.getElementById('musicIcon');
+        const eq = document.getElementById('musicEqualizer');
+        isMusicPlaying = playing;
+        if (icon) icon.className = playing ? 'bi bi-music-note-beamed' : 'bi bi-volume-mute-fill';
+        if (eq) eq.classList.toggle('paused-eq', !playing);
+    }
+
+    function playYouTubeAudio() {            // الاسم القديم محفوظ عشان باقي الكود يشتغل
+        if (!bgMusic) return;
+        userPaused = false;
+        bgMusic.muted = false;
+        bgMusic.volume = 1;
+        const pr = bgMusic.play();
+        if (pr && pr.then) {
+            pr.then(() => syncMusicUI(true)).catch(() => syncMusicUI(false));
+        } else {
+            syncMusicUI(true);
+        }
+    }
+
+    function pauseYouTubeAudio() {
+        if (!bgMusic) return;
+        userPaused = true;
+        bgMusic.pause();
+        syncMusicUI(false);
+    }
+
+    // أول ما تنفتح الصفحة: نجرّب تشغيل (صامت). المتصفح بيسمح بالصامت غالباً.
+    document.addEventListener('DOMContentLoaded', function () {
+        if (bgMusic) { const p = bgMusic.play(); if (p && p.catch) p.catch(() => {}); }
+    });
+
+    // أول ضغطة حقيقية بأي مكان: نفتح الصوت. بنعيد المحاولة لين يشتغل فعلاً.
+    (function () {
+        function unlock(e) {
+            if (userPaused || !bgMusic) return;
+            if (e && e.target && e.target.closest && e.target.closest('#musicToggleBtn')) return;
+            if (!bgMusic.paused && !bgMusic.muted) return;   // شغّال وبصوت
+            playYouTubeAudio();
+        }
+        ['click', 'touchend'].forEach(n => window.addEventListener(n, unlock, { capture: true, passive: true }));
+    })();
+
+    function toggleMusic() {
+        if (isMusicPlaying) {
+            pauseYouTubeAudio();
+        } else {
+            playYouTubeAudio();
+        }
+    }
+
+    // تأثير القلوب المتساقطة
+    function startHeartRain() {
+        const container = document.getElementById('hearts-container');
+        if (!container) return; // حاوية القلوب معطّلة
+        setInterval(() => {
+            const heart = document.createElement('div');
+            heart.classList.add('falling-heart');
+            heart.innerHTML = '𔓘';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+            heart.style.fontSize = (Math.random() * 15 + 12) + 'px';
+            container.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }, 400);
+    }
+
+    // الظهور التدريجي للعناصر أثناء التمرير (Scroll Reveal)
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // زر إضافة الموعد للتقويم
+    function addToCalendar() {
+        const title = "خطوبة مصطفى وحور";
+        const details = "حفل خطوبة مصطفى وحور – عائلة سامي الموسى وعائلة أنور آل بريج";
+        const location = "Al Habtoor Polo Resort, Dubai";
+        const startTime = "20270102T130000Z";
+        const endTime = "20270102T180000Z";
+
+        const googleUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&details=${encodeURIComponent(details)}&location=${encodeURIComponent(location)}&dates=${startTime}/${endTime}`;
+        window.open(googleUrl, '_blank');
+    }
+
+    // تأكيد الحضور (RSVP)
+    function submitRSVP(e) {
+        e.preventDefault();
+        document.getElementById('rsvpForm').style.display = 'none';
+        document.getElementById('rsvpSuccess').classList.remove('d-none');
+    }
+
+    // عداد الوقت التنازلي
+    const targetDate = new Date("2027-01-02T17:00:00+04:00").getTime();
+    const countdown = setInterval(function () {
+        const now = new Date().getTime();
+        const distance = Math.max(0, targetDate - now);
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        if (document.getElementById("days")) {
+            document.getElementById("days").innerText = days < 10 ? "0" + days : days;
+            document.getElementById("hours").innerText = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerText = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerText = seconds < 10 ? "0" + seconds : seconds;
+        }
+
+        if (distance <= 0) {
+            clearInterval(countdown);
+        }
+    }, 1000);
+
+    // التمرير التلقائي السلس مع الإيقاف الذكي عند تدخل المستخدم
+    let animationFrameId = null;
+    let isAutoScrolling = false;
+    const scrollSpeedPxPerSec = 100;   // سرعة التمرير (بكسل بالثانية) — ثابتة على كل الأجهزة
+    let scrollPos = 0, lastTs = 0;
+
+    function pageBottom() {
+        return Math.max(document.documentElement.scrollHeight, document.body.scrollHeight) - window.innerHeight;
+    }
+
+    function step(ts) {
+        if (!isAutoScrolling) return;
+        if (!lastTs) lastTs = ts;
+        const dt = Math.min(ts - lastTs, 100);   // نتجاهل القفزات لو الصفحة تجمّدت لحظة
+        lastTs = ts;
+
+        scrollPos += scrollSpeedPxPerSec * dt / 1000;
+        window.scrollTo(0, Math.round(scrollPos));
+
+        if (scrollPos >= pageBottom() - 2) {
+            stopAutoScroll();
+            return;
+        }
+        animationFrameId = requestAnimationFrame(step);
+    }
+
+    var startAutoScroll = function () {
+        if (isAutoScrolling) return;
+        isAutoScrolling = true;
+        // scroll-behavior:smooth بالـ CSS بيخلّي سفاري يعيد الحركة كل إطار فما بيتحرك؛ نوقفه أثناء التمرير التلقائي
+        document.documentElement.style.scrollBehavior = 'auto';
+        scrollPos = window.scrollY;
+        lastTs = 0;
+        animationFrameId = requestAnimationFrame(step);
+    };
+
+    function stopAutoScroll() {
+        if (isAutoScrolling) {
+            isAutoScrolling = false;
+            cancelAnimationFrame(animationFrameId);
+            document.documentElement.style.scrollBehavior = '';
+        }
+    }
+
+    // لو الضيف تدخّل (لمس/سحب/عجلة/كيبورد) بنوقف التمرير، ولو هدي وبطّل يتحرك كم ثانية بنكمل لحالنا
+    const RESUME_AFTER_MS = 1500;
+    let autoScrollWanted = false;     // بيصير true أول ما يبدأ التمرير التلقائي
+    let resumeTimer = null;
+    let touching = false;
+
+    const _startAuto = startAutoScroll;
+    startAutoScroll = function () { autoScrollWanted = true; _startAuto(); };
+
+    function canResume() {
+        if (!autoScrollWanted || isAutoScrolling || touching) return false;
+        if (document.body.classList.contains('modal-open')) return false;          // نافذة تأكيد الحضور مفتوحة
+        const ae = document.activeElement;
+        if (ae && /^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName)) return false;      // الضيف عم يكتب
+        if (window.scrollY >= pageBottom() - 2) return false;                      // وصلنا لآخر الصفحة
+        return true;
+    }
+
+    function userInteracted() {
+        stopAutoScroll();
+        clearTimeout(resumeTimer);
+        resumeTimer = setTimeout(function tryResume() {
+            if (canResume()) _startAuto();
+            else if (autoScrollWanted && !isAutoScrolling && window.scrollY < pageBottom() - 2) {
+                resumeTimer = setTimeout(tryResume, 1000);                          // لسا مشغول، نعيد الفحص
+            }
+        }, RESUME_AFTER_MS);
+    }
+
+    window.addEventListener('wheel', userInteracted, { passive: true });
+    window.addEventListener('touchstart', () => { touching = true; userInteracted(); }, { passive: true });
+    window.addEventListener('touchmove', userInteracted, { passive: true });
+    window.addEventListener('touchend', () => { touching = false; userInteracted(); }, { passive: true });
+    window.addEventListener('touchcancel', () => { touching = false; userInteracted(); }, { passive: true });
+    // حركة الدفع بعد السحب (momentum) على الآيفون ما فيها أحداث لمس، بس فيها scroll
+    window.addEventListener('scroll', function () {
+        if (!isAutoScrolling && autoScrollWanted) userInteracted();
+    }, { passive: true });
+    window.addEventListener('keydown', (e) => {
+        if (['ArrowDown', 'ArrowUp', 'Space', 'PageDown', 'PageUp'].includes(e.code)) {
+            userInteracted();
+        }
+    });
+</script>
+<script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-app.js";
+    import { getFirestore, collection, addDoc, serverTimestamp, query, orderBy, onSnapshot } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js";
+
+    // 1. إعدادات Firebase
+    const firebaseConfig = {
+        apiKey: "AIzaSyBxzEKOQ8NrNqgeJp1XePLEsbEKXdXHla4",
+        authDomain: "my-wedding-cards.firebaseapp.com",
+        projectId: "my-wedding-cards",
+        storageBucket: "my-wedding-cards.firebasestorage.app",
+        messagingSenderId: "844853477189",
+        appId: "1:844853477189:web:0866c7b5e13b877e20482c"
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    // 2. مراجع المجموعات في Firestore
+    const wishesRef = collection(db, "wishes_mustafa_hoor");
+    const rsvpRef = collection(db, "rsvp_mustafa_hoor"); // تم إضافة مرجع تأكيد الحضور
+
+    const msgForm = document.getElementById('msgForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const wishesList = document.getElementById('wishesList');
+
+    // 3. قراءة التهنئات واستعراضها لحظياً (Realtime)
+    if (wishesList) {
+        const q = query(wishesRef, orderBy("createdAt", "desc"));
+        onSnapshot(q, (snapshot) => {
+            wishesList.innerHTML = '';
+            // إخفاء القسم كاملاً (مع عدد الحاضرين) إذا ما في تهاني
+            const section = document.getElementById('wishesSection');
+            if (section) section.style.display = snapshot.empty ? 'none' : '';
+            snapshot.forEach((doc) => {
+                const data = doc.data();
+                const card = document.createElement('div');
+                card.className = 'wish-card';
+                card.innerHTML = `
+                    <div class="wish-name">${escapeHtml(data.name)}</div>
+                    <div class="wish-text">${escapeHtml(data.message)}</div>
+                `;
+                wishesList.appendChild(card);
+            });
+        });
+    }
+
+    // 4. حفظ التهنئة الجديدة عند الضغط على إرسال
+    if (msgForm) {
+        msgForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const name = document.getElementById('guestName').value.trim();
+            const message = document.getElementById('guestText').value.trim();
+
+            if (!name || !message) return;
+
+            try {
+                submitBtn.disabled = true;
+                submitBtn.innerText = 'جاري الإرسال...';
+
+                await addDoc(wishesRef, {
+                    name: name,
+                    message: message,
+                    createdAt: serverTimestamp()
+                });
+
+                alert('شكراً لك! تم إرسال تهنئتك بنجاح.');
+                msgForm.reset();
+            } catch (error) {
+                console.error("خطأ أثناء الإرسال: ", error);
+                alert('حدث خطأ أثناء الإرسال. تأكدي من إعدادات القواعد (Rules).');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerText = 'إرسال الأمنية';
+            }
+        });
+    }
+
+    // 5. دالة التحكم بإظهار/إخفاء عدد الحاضرين في المودال
+    window.toggleGuestCount = function (isAttending) {
+        const countGroup = document.getElementById('rsvpCountGroup');
+        if (countGroup) {
+            if (isAttending) {
+                countGroup.classList.remove('d-none');
+            } else {
+                countGroup.classList.add('d-none');
+            }
+        }
+    };
+
+    // الاستماع لبيانات تأكيد الحضور وحساب إجمالي الحاضرين لحظياً
+    const totalAttendeesElement = document.getElementById('totalAttendeesCount');
+
+    if (totalAttendeesElement) {
+        onSnapshot(rsvpRef, (snapshot) => {
+            let totalCount = 0;
+
+            snapshot.forEach((doc) => {
+                const data = doc.data();
+                // حساب الأشخاص الذين اختاروا "حاضر" فقط
+                if (data.status === 'حاضر') {
+                    totalCount += (data.guestsCount || 1);
+                }
+            });
+
+            // عرض النتيجة في الصفحة
+            totalAttendeesElement.innerText = totalCount;
+        });
+    }
+
+    // 6. دالة إرسال تأكيد الحضور (RSVP)
+    window.submitRSVP = async function (e) {
+        e.preventDefault();
+
+        const name = document.getElementById('rsvpName').value.trim();
+        const statusElement = document.querySelector('input[name="rsvpStatus"]:checked');
+        const status = statusElement ? statusElement.value : 'حاضر';
+        const count = status === 'حاضر' ? parseInt(document.getElementById('rsvpCount').value) : 0;
+
+        const rsvpSubmitBtn = document.getElementById('rsvpSubmitBtn');
+        const successAlert = document.getElementById('rsvpSuccess');
+        const form = document.getElementById('rsvpForm');
+
+        if (!name) return;
+
+        try {
+            rsvpSubmitBtn.disabled = true;
+            rsvpSubmitBtn.innerText = 'جاري الإرسال...';
+
+            // رفع البيانات إلى Firebase Firestore
+            await addDoc(rsvpRef, {
+                name: name,
+                status: status,
+                guestsCount: count,
+                createdAt: serverTimestamp()
+            });
+
+            // إظهار رسالة النجاح
+            form.classList.add('d-none');
+            successAlert.classList.remove('d-none');
+
+        } catch (error) {
+            console.error("خطأ أثناء حفظ التأكيد: ", error);
+            alert('حدث خطأ أثناء إرسال البيانات. يرجى المحاولة مرة أخرى.');
+            rsvpSubmitBtn.disabled = false;
+            rsvpSubmitBtn.innerText = 'إرسال التأكيد';
+        }
+    };
+
+    function escapeHtml(text) {
+        if (!text) return '';
+        return text.replace(/[&<>"']/g, (m) => ({
+            '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;'
+        })[m]);
+    }
+</script>
+
+<script>
+    // ===== كريستال الفستان =====
+    (function () {
+        var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+        function sprinkle(box, n, minS, maxS) {
+            if (!box) return;
+            for (var i = 0; i < n; i++) {
+                var c = document.createElement('span');
+                c.className = 'crystal';
+                var s = minS + Math.random() * (maxS - minS);
+                c.style.cssText = 'left:' + (Math.random() * 96 + 2) + '%;top:' + (Math.random() * 92 + 4) + '%;--s:' + s.toFixed(1) +
+                    'px;--d:' + (2.4 + Math.random() * 2.6).toFixed(2) + 's;--dl:' + (Math.random() * 4).toFixed(2) + 's';
+                box.appendChild(c);
+            }
+        }
+        sprinkle(document.getElementById('curtainCrystals'), 34, 12, 28);
+        sprinkle(document.querySelector('.slide-1'), 24, 10, 22);
+
+        // مطر كريستال خفيف بعد فتح الستارة
+        var rain = document.getElementById('crystal-rain'), timer = null;
+        function drop() {
+            if (!rain || document.hidden || rain.childElementCount > 14) return;
+            var c = document.createElement('span');
+            c.className = 'crystal fall';
+            var d = 8 + Math.random() * 6;
+            c.style.cssText = 'left:' + (Math.random() * 100) + 'vw;--s:' + (9 + Math.random() * 12).toFixed(1) + 'px;--d:' + d.toFixed(1) +
+                's;--dx:' + (Math.random() * 80 - 40).toFixed(0) + 'px';
+            rain.appendChild(c);
+            setTimeout(function () { c.remove(); }, d * 1000 + 200);
+        }
+        if (!reduce) {
+            var startRain = function () { if (!timer) timer = setInterval(drop, 900); };
+            var ov = document.getElementById('welcome-overlay');
+            if (ov) ov.addEventListener('click', function () { setTimeout(startRain, 1800); });
+        }
+    })();
+</script>
+
+</html>
